@@ -1,0 +1,9 @@
+<resources>
+        <string name="app_name">AppNavigationA1A2</string>
+        <string name="welcome_main">Actividad 1</string>
+        <string name="msg_main">Usa el menú de abajo para navegar entre Actividades.</string>
+        <string name="welcome_second">Segunda Actividad</string>
+        <string name="msg_second">Estás visualizando los detalles de la segunda Actividad.</string>
+        <string name="nav_home">Actividad 1</string>
+        <string name="nav_activity_2">Actividad 2</string>
+</resources>
